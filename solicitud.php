@@ -8,7 +8,14 @@ function finish(int $code, string $message): void {
         echo json_encode(['mensaje' => $message]);
     } else {
         header('Content-Type: text/html; charset=utf-8');
-        echo '<html lang="es"><meta charset="utf-8"><p>'.htmlspecialchars($message).'</p><a href="/">Volver a Mednology Apps</a></html>';
+        echo '<!doctype html><html lang="es-PE"><head><meta charset="utf-8">'
+            . '<meta name="viewport" content="width=device-width, initial-scale=1">'
+            . '<title>Solicitud | Mednology Apps</title>'
+            . '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&amp;display=swap">'
+            . '<link rel="stylesheet" href="/site.css?v=orbitron-1"></head>'
+            . '<body><main class="detail"><h1>Solicitud</h1><p>'
+            . htmlspecialchars($message, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8')
+            . '</p><a class="back" href="/">Volver a Mednology Apps</a></main></body></html>';
     }
     exit;
 }

@@ -18,8 +18,8 @@
   <?php if ($notFound): ?><meta name="robots" content="noindex"><?php endif ?>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Rajdhani:wght@500;600;700&amp;display=swap">
-  <link rel="stylesheet" href="/site.css?v=servicios-2">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&amp;display=swap">
+  <link rel="stylesheet" href="/site.css?v=orbitron-1">
 </head>
 <body>
 <header class="site-header"><a href="/" aria-label="Mednology Apps, inicio"><img src="/mednology-blanco.webp" width="502" height="88" alt="Mednology Apps"></a><nav class="site-nav" id="site-nav" aria-label="Navegación principal">
