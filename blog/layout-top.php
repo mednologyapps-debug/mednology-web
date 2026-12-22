@@ -19,17 +19,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Rajdhani:wght@500;600;700&amp;display=swap">
-  <link rel="stylesheet" href="/site.css?v=servicios-1">
+  <link rel="stylesheet" href="/site.css?v=servicios-2">
 </head>
 <body>
 <header class="site-header"><a href="/" aria-label="Mednology Apps, inicio"><img src="/mednology-blanco.webp" width="502" height="88" alt="Mednology Apps"></a><nav class="site-nav" id="site-nav" aria-label="Navegación principal">
   <details class="services-menu">
     <summary>Servicios</summary>
     <div class="services-menu-panel">
-      <a href="/servicios/agentes-ia/"><img src="/assets/servicios/agentes-ia.webp" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Desarrollo de agentes IA</span></a>
-      <a href="/servicios/aplicaciones-moviles/"><img src="/assets/servicios/aplicaciones-moviles.webp" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Desarrollo de aplicaciones móviles</span></a>
-      <a href="/servicios/desarrollo-web/"><img src="/assets/servicios/desarrollo-web.webp" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Desarrollo de páginas web a medida</span></a>
-      <a href="/servicios/automatizaciones-whatsapp/"><img src="/assets/servicios/automatizaciones-whatsapp.webp" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Desarrollo de automatizaciones para WhatsApp</span></a>
+      <a href="/servicios/agentes-ia/"><img src="/assets/servicios/agentes-ia.webp" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Agentes de IA</span></a>
+      <a href="/servicios/aplicaciones-moviles/"><img src="/assets/servicios/aplicaciones-moviles.webp" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Aplicaciones móviles</span></a>
+      <a href="/servicios/desarrollo-web/"><img src="/assets/servicios/desarrollo-web.webp" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Páginas web a medida</span></a>
+      <a href="/servicios/automatizaciones-whatsapp/"><img src="/assets/servicios/automatizaciones-whatsapp.webp" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Automatizaciones para WhatsApp</span></a>
       <a href="/servicios/ciberseguridad-pentesting/"><img src="/assets/servicios/ciberseguridad-pentesting.webp" alt="" width="512" height="512" loading="lazy" decoding="async"><span>Ciberseguridad</span></a>
     </div>
   </details>

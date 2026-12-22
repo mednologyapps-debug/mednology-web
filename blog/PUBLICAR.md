@@ -8,4 +8,4 @@
 
 ## Videos de servicios
 
-Edita `videos-servicios.json`. En el servicio adecuado, coloca un enlace de YouTube apto para insertar o la ruta de un MP4, por ejemplo `/assets/demos/mi-demo.mp4`. Si usas un MP4 en el repositorio, sube también el archivo a la ruta indicada. Los servicios sin enlace muestran «Video en preparación».
+Edita `videos-servicios.json`. En el servicio adecuado, coloca un enlace de YouTube apto para insertar o la ruta de un MP4, por ejemplo `/assets/demos/mi-demo.mp4`. Si usas un MP4 en el repositorio, sube también el archivo a la ruta indicada. El video se reproduce al pulsar el botón central de la portada. Mientras el servicio no tenga un enlace, la portada muestra «Demo en preparación».

@@ -6,5 +6,5 @@
     <path d="M12 2a9.87 9.87 0 0 0-8.53 14.82L2 22l5.32-1.4A9.92 9.92 0 1 0 12 2zm0 18a8.08 8.08 0 0 1-4.13-1.14l-.3-.18-3.16.83.84-3.08-.2-.31A8.15 8.15 0 1 1 12 20z"/>
   </svg>
 </a>
-<script src="/site.js?v=servicios-1" defer></script></body>
+<script src="/site.js?v=servicios-2" defer></script></body>
 </html>
