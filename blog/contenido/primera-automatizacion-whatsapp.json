@@ -1,0 +1,29 @@
+{
+  "titulo": "Cómo preparar tu primera automatización de WhatsApp para atención al cliente",
+  "resumen": "Elige qué conversación automatizar primero, diseña el traspaso a tu equipo y mide si el cliente resuelve su consulta.",
+  "fecha": "2026-12-22",
+  "servicio": "automatizaciones-whatsapp",
+  "secciones": [
+    {
+      "titulo": "Elige una conversación frecuente que tenga un resultado claro",
+      "parrafos": [
+        "Revisa una muestra de conversaciones recientes y agrupa las solicitudes por intención. En una clínica podría ser confirmar o reagendar una cita. En un taller, consultar el estado de una revisión. En una tienda, comprobar el avance de un pedido.",
+        "Para una primera versión, prioriza un flujo con volumen suficiente, un sistema que ya tenga los datos y un resultado que puedas medir. Confirmar una cita es un buen ejemplo si el equipo ya trabaja con una agenda digital y puede ver allí las confirmaciones."
+      ]
+    },
+    {
+      "titulo": "Decide qué puede hacer el sistema y cuándo debe intervenir una persona",
+      "parrafos": [
+        "En el flujo de citas, el cliente recibe opciones para confirmar o solicitar un cambio. Una confirmación actualiza la agenda. Si faltan cupos, la reserva es especial o la persona pide ayuda, la conversación pasa al equipo con el contexto de la solicitud.",
+        "Antes de activarlo, prueba qué ocurre si el cliente escribe en texto libre, si el dato no coincide o si la agenda no está disponible. Pide solo la información necesaria y evita mostrar datos sensibles en los mensajes."
+      ]
+    },
+    {
+      "titulo": "Mide citas confirmadas y conversaciones resueltas",
+      "parrafos": [
+        "Registra cuántas personas confirman, cuántas necesitan hablar con un asesor y cuánto demora el equipo en responder a las derivaciones. Compara esos resultados con un periodo previo de volumen parecido. Si aumentan las derivaciones sin contexto, corrige el traspaso antes de agregar más flujos.",
+        "Para cotizar una primera versión, reúne el volumen semanal de conversaciones, ejemplos anonimizados de mensajes, el nombre del sistema donde guardas las citas o pedidos y quién atenderá los casos que la automatización derive."
+      ]
+    }
+  ]
+}

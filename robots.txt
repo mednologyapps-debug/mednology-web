@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /solicitud.php
 Sitemap: https://mednologyapps.com/sitemap.xml
+Sitemap: https://mednologyapps.com/blog/sitemap.php

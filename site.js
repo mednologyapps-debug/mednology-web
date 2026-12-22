@@ -117,3 +117,86 @@ if (lunarMedia) {
   canScrub.addEventListener('change', configureMotion);
   configureMotion();
 }
+
+const servicesMenu = document.querySelector('.services-menu');
+
+if (servicesMenu) {
+  const trigger = servicesMenu.querySelector('summary');
+  const hoverMenu = matchMedia('(min-width: 768px) and (hover: hover) and (pointer: fine)');
+
+  servicesMenu.addEventListener('pointerenter', (event) => {
+    if (hoverMenu.matches && event.pointerType === 'mouse') servicesMenu.open = true;
+  });
+
+  servicesMenu.addEventListener('pointerleave', (event) => {
+    const focusedLink = servicesMenu.contains(document.activeElement) && document.activeElement !== trigger;
+    if (hoverMenu.matches && event.pointerType === 'mouse' && !focusedLink) servicesMenu.open = false;
+  });
+
+  servicesMenu.addEventListener('focusout', (event) => {
+    if (!servicesMenu.contains(event.relatedTarget) && !servicesMenu.matches(':hover')) servicesMenu.open = false;
+  });
+
+  servicesMenu.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && servicesMenu.open) {
+      event.stopPropagation();
+      servicesMenu.open = false;
+      trigger.focus();
+    }
+  });
+
+  document.addEventListener('click', (event) => {
+    if (!servicesMenu.contains(event.target)) servicesMenu.open = false;
+  });
+  hoverMenu.addEventListener('change', () => { servicesMenu.open = false; });
+}
+
+const demo = document.querySelector('[data-service-video]');
+
+if (demo) {
+  async function prepareDemo() {
+    const response = await fetch('/videos-servicios.json');
+    if (!response.ok) return;
+    const config = (await response.json())[demo.dataset.serviceVideo];
+    if (typeof config !== 'string' || !config.trim()) return;
+
+    const url = new URL(config, window.location.origin);
+    if (url.protocol !== 'https:' && url.origin !== window.location.origin) return;
+    const youtubeId = url.hostname === 'youtu.be' ? url.pathname.slice(1)
+      : ['www.youtube.com', 'youtube.com', 'm.youtube.com'].includes(url.hostname) ? url.searchParams.get('v')
+      : null;
+    const container = demo.querySelector('.demo-media');
+    const serviceTitle = document.querySelector('#service-title').textContent;
+
+    if (youtubeId && /^[a-zA-Z0-9_-]{11}$/.test(youtubeId)) {
+      const play = document.createElement('button');
+      play.type = 'button';
+      play.textContent = 'Reproducir demo';
+      play.addEventListener('click', () => {
+        const player = document.createElement('iframe');
+        player.src = `https://www.youtube-nocookie.com/embed/${youtubeId}?autoplay=1`;
+        player.title = `Demo de ${serviceTitle}`;
+        player.allow = 'autoplay; fullscreen';
+        player.allowFullscreen = true;
+        container.replaceChildren(player);
+        player.focus();
+      }, { once: true });
+      container.replaceChildren(play);
+    } else if (/\.mp4$/i.test(url.pathname)) {
+      const player = document.createElement('video');
+      player.src = url.href;
+      player.controls = true;
+      player.preload = 'none';
+      player.playsInline = true;
+      player.setAttribute('aria-label', `Demo de ${serviceTitle}`);
+      const placeholder = container.firstElementChild;
+      player.addEventListener('error', () => {
+        placeholder.textContent = 'No pudimos reproducir el video.';
+        container.replaceChildren(placeholder);
+      }, { once: true });
+      container.replaceChildren(player);
+    }
+  }
+
+  prepareDemo().catch(() => { /* Keep the placeholder available if the video cannot be loaded. */ });
+}
